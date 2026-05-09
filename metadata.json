@@ -1,0 +1,5 @@
+{
+  "name": "Neon Jumper",
+  "description": "A fast-paced vertical jumping game built with HTML5 Canvas and vanilla JavaScript.",
+  "requestFramePermissions": []
+}
